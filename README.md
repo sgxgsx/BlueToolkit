@@ -46,7 +46,7 @@ This work led to a research paper accepted at WOOT 25': *add missing link when w
 
 # Installation
 
-BlueToolkit can be installed on bare metal Ubuntu/Debian systems (recommended) or using a Virtual Machine. In both cases the installer will prompt to install the specific modules for Braktooth and BluetoothAssistant, which require specific hardware devices to be available and plugged in.
+BlueToolkit can be installed on bare metal Ubuntu/Debian systems (recommended) or Arch-based systems such as CachyOS, Manjaro and EndeavourOS (the installer detects the distro family and installs distro-appropriate packages with `apt` or `pacman`, skipping dependencies that are already satisfied — including compatible providers such as `zlib-ng-compat` for `zlib`), or using a Virtual Machine. In both cases the installer will prompt to install the specific modules for Braktooth and BluetoothAssistant, which require specific hardware devices to be available and plugged in.
 Standalone modules installation can also be done separately by running the installer again.
 
 
